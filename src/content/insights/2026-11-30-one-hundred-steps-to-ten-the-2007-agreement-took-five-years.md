@@ -3,11 +3,9 @@ title: "One Hundred Steps to Ten: The 2007 Agreement Took Five Years"
 summary: "Manila put a number on the new defence arrangement: a hundred approval steps down to ten. No Australian figure was published beside it. The treaty it serves was signed in 2007 and took five years to take effect, all of it inside domestic procedure."
 themes:
   - "Defence"
-image: ./116-one-hundred-steps-to-ten-the-2007-agreement-took-five-years.jpg
+image: ../../assets/insights/one-hundred-steps-to-ten-the-2007-agreement-took-five-years.jpg
 imageCredit: "Photo: LCPL Bree Crane, Department of Defence image library. Australian and Philippine troops on parade together, October 2026."
-queue: 116
-vault: "116-one-hundred-steps-to-ten.md"
-release_by: 2026-12-04
+date: 2026-11-30
 ---
 On 15 November, at a cruise terminal on Manila South Harbor, the Philippine Secretary of National Defense and Australia’s ambassador to the Philippines signed a new Defence Cooperation Arrangement (Baroña, 2026). Anthony Albanese watched the signing, in Manila for the ASEAN summit (Reuters, 2026). Gilberto Teodoro Jr, who signed for the Philippines, then told reporters what the arrangement would do for his department. “Rather than 100 steps to do a single thing, it will just now take 10 and it will be more purposive and not ad hoc.” The steps he means are the procedures for mounting a joint activity, and he supplied a label for the arrangement as well: “It is the anti-red tape measure of our SOVFA” (Lee-Brago, 2026).
 
