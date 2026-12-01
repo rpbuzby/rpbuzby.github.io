@@ -3,11 +3,9 @@ title: "Count the Back Office First"
 summary: "Victoria’s new government has committed to a ten-year hiring freeze benchmarked to 2014-15 staffing levels, and the state’s own review says it cannot measure that. Build the position-level workforce data first, or a decade of resignations will decide what the service looks like."
 themes:
   - "Change & Transformation"
-image: ./119-count-the-back-office-first.jpg
+image: ../../assets/insights/count-the-back-office-first.jpg
 imageCredit: "Photo: cottonbro studio, via Pexels. One person at a bank of desks on an otherwise empty office floor."
-queue: 119
-vault: "119-count-the-back-office-first.md"
-release_by: 2026-12-11
+date: 2026-12-01
 ---
 Victoria changed government on Saturday 28 November. The Coalition ended twelve years of Labor rule, Ben Carroll lost his own seat of Niddrie and conceded before half past eight, and Jess Wilson is premier (ABC News, 2026). Seats were still being counted days later, and the Coalition’s tally kept rising. The direction was settled on the night.
 
