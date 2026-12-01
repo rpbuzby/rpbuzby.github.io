@@ -3,11 +3,9 @@ title: "Who Has to Prove the Downtime?"
 summary: "Microsoft’s contract capped what the November outage owes before it happened: at most half of one month’s fees for the service that failed, and only if the agency claims it by 31 December. A correlated outage needs terms written before signature."
 themes:
   - "Change & Transformation"
-image: ./120-who-has-to-prove-the-downtime.jpg
+image: ../../assets/insights/who-has-to-prove-the-downtime.jpg
 imageCredit: "Photo: panumas nikhomkhai, via Pexels. An engineer’s hand at a core network switch."
-queue: 120
-vault: "120-who-has-to-prove-the-downtime.md"
-release_by: 2026-12-11
+date: 2026-12-02
 ---
 Microsoft’s November outage reached Australia early on Friday 13 November 2026. Public servants arrived at their desks to find that Outlook and Exchange had failed, and Teams and SharePoint with them. The Canberra Times (2026) reported that the outage locked almost 200,000 public servants out of their emails. ASIO and the Australian Federal Police were among the organisations affected, and so was the ABC (Williams, 2026). The NSW and ACT governments both run on Microsoft 365, as do several councils (Fenwicke, 2026). Microsoft said in a statement released at 6am AEDT on Saturday 14 November that Microsoft 365 services had been restored, putting the failure at more than 24 hours (Brookes, 2026; Williams, 2026).
 
