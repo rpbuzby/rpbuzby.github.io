@@ -3,11 +3,9 @@ title: "Every Number Comes Later"
 summary: "Australia’s new treaty with Solomon Islands binds Honiara on bases and sensitive infrastructure, and sets no money and no dates against what Australia promises. The only figure on the record came from a minister on television, and the financing plan is still unwritten."
 themes:
   - "Defence"
-image: ./121-every-number-comes-later.jpg
+image: ../../assets/insights/every-number-comes-later.jpg
 imageCredit: "Photo: Caleb Oquendo, via Pexels. A broadcast camera trained on an interview subject."
-queue: 121
-vault: "121-every-number-comes-later.md"
-release_by: 2026-12-11
+date: 2026-12-03
 ---
 Australia and Solomon Islands signed a treaty in Canberra on 25 November 2026, and the Department of Foreign Affairs and Trade published the full text (DFAT, 2026a). It runs to ten articles, names Australia as Solomon Islands’ primary security partner, rules out foreign military bases, and promises a partnership reaching from education to energy supply. The document holds no dollar figure. The numbers it does set are deadlines. A committee has two weeks to convene when either government asks, and a dispute has six months to settle.
 
