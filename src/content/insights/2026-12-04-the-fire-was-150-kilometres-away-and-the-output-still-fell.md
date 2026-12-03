@@ -3,11 +3,9 @@ title: "The Fire Was 150 Kilometres Away and the Output Still Fell"
 summary: "Australia already has a measured link between air-quality readings and lost solar generation, and now a modelled map of how far smoke travels from a fire. No published forecast puts the two together to say which half-hour the loss falls in."
 themes:
   - "Emergency Management & Resilience"
-image: ./117-the-fire-was-150-kilometres-away-and-the-output-still-fell.jpg
+image: ../../assets/insights/the-fire-was-150-kilometres-away-and-the-output-still-fell.jpg
 imageCredit: "Photo: Ben Shepherd, NSW Rural Fire Service, via the NSW RFS Flickr archive. Smoke over the Blue Mountains, August 2015."
-queue: 117
-vault: "117-the-output-still-fell.md"
-release_by: 2026-12-18
+date: 2026-12-04
 ---
 On New Year’s Day 2020 the air quality index in Canberra passed 3,400, and rooftop solar output across the city fell by 45 per cent. No fire reached the city that day, and the sun was where it should be at the start of January. What stood between those panels and that sun was smoke, from fires burning well away from it.
 
