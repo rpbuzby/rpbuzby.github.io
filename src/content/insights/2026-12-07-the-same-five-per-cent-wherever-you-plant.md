@@ -3,11 +3,9 @@ title: "The Same Five Per Cent Wherever You Plant"
 summary: "A global study finds the fire consequence of planting trees flips direction from one biome to the next. Australia’s carbon scheme withholds the same 5 per cent from every project, and its own regulator says it cannot evaluate what a particular site needs."
 themes:
   - "Emergency Management & Resilience"
-image: ./118-the-same-five-per-cent-wherever-you-plant.jpg
+image: ../../assets/insights/the-same-five-per-cent-wherever-you-plant.jpg
 imageCredit: "Photo: Ben Shepherd, NSW Rural Fire Service, via the NSW RFS Flickr archive. Deep Creek hazard reduction, May 2012."
-queue: 118
-vault: "118-the-same-five-per-cent-wherever-you-plant.md"
-release_by: 2026-12-18
+date: 2026-12-07
 ---
 Glenelg Shire, in Victoria’s far south-west, went into its Fire Danger Period at 1am on Monday 16 November, ahead of the usual date. Andrew Barry, an assistant chief fire officer in CFA’s District 4, said the declaration had been made because conditions were extremely dry, “particularly within forested areas and plantations”. Barry said the three-month rainfall deficit for much of the shire had been its lowest on record, and described a green drought, where grass looks green on top with no moisture underneath (Country Fire Authority, 2026b).
 
