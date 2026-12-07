@@ -3,11 +3,9 @@ title: "Almost Thirty Crop Fires Before the First Total Fire Ban"
 summary: "Victoria’s outlook puts the increase from January, but the Mallee has already had almost 30 crop fires and two consecutive total fire bans. A wet spring changed what ignites a paddock now, and the curing data can read new green growth as safe."
 themes:
   - "Emergency Management & Resilience"
-image: ./122-almost-thirty-crop-fires-before-the-first-total-fire-ban.jpg
+image: ../../assets/insights/almost-thirty-crop-fires-before-the-first-total-fire-ban.jpg
 imageCredit: "Photo: NSW Rural Fire Service, via the NSW RFS Flickr archive. Grass growth in a farm paddock, September 2012."
-queue: 122
-vault: "122-almost-thirty-crop-fires.md"
-release_by: 2026-12-18
+date: 2026-12-08
 ---
 Crews were called to a header fire shortly after 3pm on Sunday 22 November, in standing crop at Nandaly in Victoria’s Mallee. It was declared under control at 7.04pm, having burnt about 2,000 hectares and destroyed five outbuildings. More than 30 CFA tankers worked it alongside six water-bombing aircraft, and a firefighter was taken to a Melbourne hospital with burns. Residents of Nandaly and three neighbouring localities were told to shelter indoors under the season’s first Emergency Warning in Victoria (Country Fire Authority, 2026c).
 
