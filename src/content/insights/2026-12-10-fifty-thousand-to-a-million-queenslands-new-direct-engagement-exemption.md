@@ -3,11 +3,9 @@ title: "Fifty Thousand to a Million: Queensland’s New Direct Engagement Exempt
 summary: "Queensland cannot say what a decade of Advance Queensland cost, because nobody held the total after governance decentralised. From 1 January 2027 agencies may engage a small or medium business directly up to $1 million, and the open data records the method only from $500,000."
 themes:
   - "Change & Transformation"
-image: ./124-fifty-thousand-to-a-million-queenslands-new-direct-engagement-exemption.jpg
+image: ../../assets/insights/fifty-thousand-to-a-million-queenslands-new-direct-engagement-exemption.jpg
 imageCredit: "Photo: mali maeder, via Pexels. Numbered storage bins filed in sequence on a shelf."
-queue: 124
-vault: "124-fifty-thousand-to-a-million.md"
-release_by: 2026-12-31
+date: 2026-12-10
 ---
 In preparing an audit tabled on 27 November, the Queensland Audit Office asked the state’s innovation department how much Advance Queensland had cost. The department compiled an answer from several sources, among them its grant management platform and a central whole-of-government register of recipients set up when the initiative began. It came back as $785.8 million of allocations across all 114 programs as at December 2025. That is about $57 million short of the budget figure the same department supplied elsewhere. The auditor could not separate unspent money from cost its sources had missed, from programs that were never recorded, or from administration charged to no program. The finding is a heading in the report: “We could not identify the total amount spent on the AQ initiative” (Queensland Audit Office, 2026).
 
