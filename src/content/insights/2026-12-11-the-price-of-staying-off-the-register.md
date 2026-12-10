@@ -3,11 +3,9 @@ title: "The Price of Staying Off the Register"
 summary: "From 1 January 2027 an unregistered NDIS provider must charge 20 per cent less for some participation supports and 6 per cent less for some assistance with daily living. One cause is given for both rates, and no costing was published."
 themes:
   - "Change & Transformation"
-image: ./125-the-price-of-staying-off-the-register.jpg
+image: ../../assets/insights/the-price-of-staying-off-the-register.jpg
 imageCredit: "Photo: Mikhail Nilov, via Pexels. A support worker helping a man read Braille."
-queue: 125
-vault: "125-the-price-of-staying-off-the-register.md"
-release_by: 2026-12-31
+date: 2026-12-11
 ---
 From 1 January 2027 some supports in the National Disability Insurance Scheme will have two lawful prices for the same hour of work, and the gap between them depends on which support it is. A provider not registered with the NDIS Quality and Safeguards Commission “must charge lower amounts than registered providers” for some social, economic and civic participation supports, by 20 per cent, and for some assistance with daily living, by 6 per cent (McAllister, 2026d). The change prohibits nothing. The unregistered provider keeps its participants and stays in business. It is simply required to be cheaper.
 
