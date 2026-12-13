@@ -3,11 +3,9 @@ title: "Which Side of the Indian Ocean Was the Signal In?"
 summary: "Australia’s summer bushfire outlook reports the Indian Ocean Dipole as one number, and a paper published five days later puts the peak-season signal in its eastern half. Publishing the components would help, but the missing step is a threshold somebody owns."
 themes:
   - "Emergency Management & Resilience"
-image: ./126-which-side-of-the-indian-ocean-was-the-signal-in.jpg
+image: ../../assets/insights/which-side-of-the-indian-ocean-was-the-signal-in.jpg
 imageCredit: "Photo: NSW Rural Fire Service, via the NSW RFS Flickr archive. Air Crane Malcolm arrives for the 2012/13 season."
-queue: 126
-vault: "126-which-side-of-the-indian-ocean.md"
-release_by: 2027-01-09
+date: 2026-12-14
 ---
 On 27 November, AFAC released Australia’s national bushfire outlook for summer. Fire authorities expect heightened risk in six states and territories, including much of Victoria and the Hunter in New South Wales, driven by “persistent low soil moisture, high fuel loads and forecast dry conditions” (AFAC, 2026b). The climate reasoning underneath runs to two sentences. One is about the Pacific, where a strong El Niño is active and expected to persist into autumn 2027. The other is about the Indian Ocean, and it reports a single number. “The Indian Ocean Dipole is currently positive, with models suggesting it will return to neutral in early summer.”
 
