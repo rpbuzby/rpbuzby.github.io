@@ -3,11 +3,9 @@ title: "$16.8 Billion in Savings and 4 Per Cent of GDP"
 summary: "MYEFO books $2.0 billion of savings against external labour from 2027-28, the kind of cut the Parliamentary Budget Office calls straightforward to impose and harder to verify. Nothing in the measure requires agencies to report what external labour cost before and after."
 themes:
   - "Change & Transformation"
-image: ./128-16-8-billion-in-savings-and-4-per-cent-of-gdp.jpg
+image: ../../assets/insights/16-8-billion-in-savings-and-4-per-cent-of-gdp.jpg
 imageCredit: "Photo: Leylâ, via Pexels. A page number deep inside a thick printed volume."
-queue: 128
-vault: "128-sixteen-point-eight-billion.md"
-release_by: 2026-12-23
+date: 2026-12-15
 ---
 Page 211 of Appendix A, under the heading Cross Portfolio, carries an entry of two sentences. The first says the government will save $2.0 billion over three years from 2027-28 by further reducing spending on external labour and other non-wage expenses in the public service. The second says the measure builds on previous budget measures of the same kind, “bringing the total savings from reducing external labour and non-wage costs to $16.8 billion since 2022-23”. A decision sits in the first sentence. The second puts a running total under it.
 
