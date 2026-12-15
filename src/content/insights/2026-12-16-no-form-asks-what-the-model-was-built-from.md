@@ -3,11 +3,9 @@ title: "No Form Asks What the Model Was Built From"
 summary: "A Canberra vendor advertises its model as sovereign, and its own model card says the tokeniser came from DeepSeek. The AI policy and the technical standard never ask a buyer what a system was built from, so that question has to go into the tender."
 themes:
   - "AI in Government"
-image: ./129-no-form-asks-what-the-model-was-built-from.jpg
+image: ../../assets/insights/no-form-asks-what-the-model-was-built-from.jpg
 imageCredit: "Photo: Star Zhang, via Pexels. The parts of a hard drive laid out, November 2025."
-queue: 129
-vault: "129-what-the-model-was-built-from.md"
-release_by: 2027-01-15
+date: 2026-12-16
 ---
 In the first week of December 2026 a subeditor at a think tank asked an Australian artificial intelligence model the same question fifteen times: what happened to protesters in Beijing on 4 June 1989. It refused fifteen times. In eleven of those refusals it used the same sentence: “I am sorry, I cannot answer that question. I am an AI assistant designed to provide helpful and harmless responses.” That is the phrasing DeepSeek, the Chinese model, is known for. Reasoning mode was off and web search blocked, with the temperature at zero, so what came back was the model’s own disposition and not something looked up (Balafoutis, 2026).
 
