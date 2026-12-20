@@ -3,10 +3,9 @@ title: "The Assistance Ended on Schedule"
 summary: "A new Monash study finds household energy hardship after Black Saturday rose in 2010 and 2011, while the fire year showed nothing. Recovery was funded and judged inside 2009, so by the worst year nobody was still measuring."
 themes:
   - "Emergency Management & Resilience"
-image: ./123-the-assistance-ended-on-schedule.jpg
+image: ../../assets/insights/the-assistance-ended-on-schedule.jpg
 imageCredit: "Photo: NSW Rural Fire Service, via the NSW RFS Flickr archive. A destroyed home at Winmalee, October 2013."
-queue: 123
-vault: "123-the-assistance-ended-on-schedule.md"
+date: 2026-12-21
 ---
 The Black Saturday fires began on 7 February 2009 and killed 173 people (2009 Victorian Bushfires Royal Commission, 2010). The fires destroyed 2,029 homes and damaged more than 2,000 other structures (Wang & Smyth, 2025). The official response to those fires was built almost entirely around 2009. A reconstruction authority was established on 10 February, three days after the fires began, and emergency payments followed immediately.
 
@@ -34,8 +33,15 @@ The evidence we now have came about by accident. HILDA is a general-purpose hous
 
 The paper’s own policy section shows how narrow the available recommendations can become. Wang and Smyth identified a problem of timing, and what they recommend are programs that “nudge households toward higher levels of openness to experience”, along with financial literacy training targeted at disaster-prone regions. Those recommendations follow from the moderation analysis, which found that openness softened the effect, as did the habit of planning finances over a longer horizon. A study that can only move household traits will finish by recommending that households change.
 
-The same narrowness runs through the systems that would have to notice. Victorian retailers work under a payment difficulty framework obliging them to help customers who fall behind. The regulator’s guidance on what a retailer should weigh lists fifteen circumstances, among them family violence and “unexpected and essential cost-of-living expenses” (Essential Services Commission, 2026b, p. 29). That list is not exhaustive, but a fire does not appear on it. The Energy Retail Code of Practice gives a dedicated Part to customers affected by family violence and another to life support equipment. There is no equivalent Part for a disaster (Essential Services Commission, 2026a). Energy hardship schemes sort households by arrears and by named vulnerabilities, and disaster assistance sorts them by property damage and immediate need. A household whose bills climb two years after a fire is sorted by neither.
+The same narrowness runs through the systems that would have to notice. Victorian retailers work under a payment difficulty framework obliging them to help customers who fall behind. The regulator’s guidance on what a retailer should weigh lists fifteen circumstances, among them family violence and “unexpected and essential cost-of-living expenses” (Essential Services Commission, 2026b, p. 30). That list is not exhaustive, but a fire does not appear on it. The Energy Retail Code of Practice gives a dedicated Part to customers affected by family violence and another to life support equipment. There is no equivalent Part for a disaster (Essential Services Commission, 2026a). Energy hardship schemes sort households by arrears and by named vulnerabilities, and disaster assistance sorts them by property damage and immediate need. A household whose bills climb two years after a fire is sorted by neither.
 
 Recovery programs are funded for the year of the fire and judged on what they delivered inside it. By that standard the Black Saturday response worked. Knowing whether it was still working in 2011 would have required somebody to still be measuring in 2011, and that is a decision taken back in 2009, when the third year after a fire belongs to nobody.
 
 ## References
+
+- 2009 Victorian Bushfires Royal Commission. 2010. *Final Report: Summary*. Parliamentary Paper No. 332, Session 2006–10. Melbourne: Parliament of Victoria. https://knowledge.aidr.org.au/media/4457/vbrc_summary.pdf
+- Essential Services Commission. 2026a. *Energy Retail Code of Practice*, version 7, effective 1 October 2026. Melbourne: Essential Services Commission. https://www.esc.vic.gov.au/sites/default/files/documents/Energy%20Retail%20Code%20of%20Practice%20%28version%207%29.pdf
+- Essential Services Commission. 2026b. *Guideline: Payment Difficulty Framework*, 1 October 2026. Melbourne: Essential Services Commission. https://www.esc.vic.gov.au/sites/default/files/documents/GL%20-%20Guideline-Payment%20Difficulty%20Framework%20-%201%20October%202026%20-%2020261001.pdf
+- Victorian Government. 2013. *Victorian Bushfire Recovery Four Year Update*. Prepared by the Fire Recovery Unit, Department of Planning and Community Development. Melbourne: State of Victoria. https://knowledge.aidr.org.au/media/12423/black-saturday-bushfire-evaluation-report-recovery-four-year-report-vicotria-2009.pdf
+- Wang, Yitian, and Russell Smyth. 2025. “The effect of extreme wildfire exposure on energy poverty: evidence from Australia’s Black Saturday bushfires.” Monash University Department of Economics Discussion Paper 2025-12. https://ideas.repec.org/p/mos/moswps/2025-12.html
+- Wang, Yitian, and Russell Smyth. 2026. “The effect of extreme wildfire exposure on energy poverty: evidence from Australia’s Black Saturday bushfires.” *American Journal of Agricultural Economics*, published online 4 November 2026. https://doi.org/10.1002/ajae.70106
