@@ -3,11 +3,9 @@ title: "Three Institutions Fell Together: What Two Trust Surveys Measure"
 summary: "Three institutions fell by almost the same amount in one four-month window, so no department can claim the ANUpoll trust number as a benefit its programme caused. The Commission’s survey asks about a service someone used, and that one a department can act on."
 themes:
   - "Change & Transformation"
-image: ./131-three-institutions-fell-together-what-two-trust-surveys-measure.jpg
+image: ../../assets/insights/three-institutions-fell-together-what-two-trust-surveys-measure.jpg
 imageCredit: "Photo: Sora Shimazaki, via Pexels. A questionnaire being filled in at a desk."
-queue: 131
-vault: "131-three-institutions-fell-together.md"
-release_by: 2027-01-15
+date: 2026-12-22
 ---
 Between 26 October and 25 November 2026, 3,574 Australians answered a survey about how they were going and what they made of their country. One figure from it has been quoted more than any other. Confidence in the federal government came back at 26.3 per cent, below the 27.3 per cent recorded in January 2020, during Black Summer, which had been the lowest reading in the series (Biddle & Gray, 2026). Those two points sit close enough that the difference is not statistically significant, and the authors say so. Even allowing for that, the comparison is worth making: 26.3 sits a little below what public confidence registered while much of Australia was burning.
 
