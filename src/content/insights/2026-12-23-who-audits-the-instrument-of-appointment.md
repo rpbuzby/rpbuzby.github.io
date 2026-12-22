@@ -3,11 +3,9 @@ title: "Who Audits the Instrument of Appointment?"
 summary: "A Commonwealth statutory office holder’s appointment instrument told him to report conflicts to the Minister, and nobody checked whether he ever had. A self-declared obligation produces declarations, so the cheaper pre-award question is whether anyone audited compliance last year."
 themes:
   - "Change & Transformation"
-image: ./132-who-audits-the-instrument-of-appointment.jpg
+image: ../../assets/insights/who-audits-the-instrument-of-appointment.jpg
 imageCredit: "Photo: Josh Withers, via Pexels. Parliament House, Canberra, October 2020."
-queue: 132
-vault: "132-who-audits-the-instrument-of-appointment.md"
-release_by: 2027-01-22
+date: 2026-12-23
 ---
 The Aged Care Pricing Commissioner put his procurement question to his executive assistant in writing. “Can you please check the rules with Procurement about me engaging a business process/improvement consultant,” John Dicer wrote on 14 January 2020. “Some of the questions I need answered are can I do a direct source, do I need to get a couple of quotes and is there any threshold that if exceeded means I need to go to an open tender process?” He met a member of the Department of Health’s Procurement Advisory Team the same day, who wrote a note by hand: “ACPC ↓ 80k (40-50) bus proc improve consultant” (National Anti-Corruption Commission [NACC], 2026b, pp. 23-24). Eighty thousand dollars was the figure above which the Department would have had to advertise the work. The contract that followed came in at $77,000.
 
