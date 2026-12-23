@@ -3,11 +3,9 @@ title: "Count the Fires, Then Count the Hectares"
 summary: "Prevention campaigns are assessed on ignition counts because incident systems record attendances. Nine fires burnt 97 per cent of New Jersey’s 2025 acreage, four of them with no determined cause, and Australia’s area-by-cause figures were last compiled by a broadcaster in January 2020."
 themes:
   - "Emergency Management & Resilience"
-image: ./133-count-the-fires-then-count-the-hectares.jpg
+image: ../../assets/insights/count-the-fires-then-count-the-hectares.jpg
 imageCredit: "Photo: Stephen Kada, via the NSW RFS Flickr archive. Crews at a fire investigation session, March 2013."
-queue: 133
-vault: "133-count-the-fires-then-count-the-hectares.md"
-release_by: 2027-01-26
+date: 2026-12-24
 ---
 In the week before Christmas, Victoria’s fire agencies warned about the fires people start without meaning to. The Country Fire Authority supplied the figure: since 1 January 2026 it had responded to 357 escaped burn-offs and 461 campfire incidents across the state. Crime Stoppers Victoria partnered on it with the state’s conservation regulator, police and fire agencies. Detective Inspector Chris Murray of the Arson and Explosives Squad made the comparison: “Accidental and recklessly lit fires are just as devastating as those fires deliberately lit. The consequences and outcomes to the community are the same.”
 
