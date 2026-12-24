@@ -3,10 +3,9 @@ title: "Ask Who Wrote the Letter"
 summary: "Complaint systems read a letter as evidence about the person who sent it, and a survey of 512 British officials shows that assumption failing. Australian courts require evidence to state that AI was not used, while the Ombudsman’s complaint guide does not mention it."
 themes:
   - "AI in Government"
-image: ./127-ask-who-wrote-the-letter.jpg
+image: ../../assets/insights/ask-who-wrote-the-letter.jpg
 imageCredit: "Photo: cottonbro studio, via Pexels. An office worker reading a file under a desk lamp."
-queue: 127
-vault: "127-ask-who-wrote-the-letter.md"
+date: 2026-12-25
 ---
 At ten o’clock on the night before a scheduled removal, an official in Britain’s asylum system received more than a hundred pages of submissions. The points in them were weak, padded out with detail that did not matter. The removal did not go ahead, because the decision maker had to answer the claim and could not read a hundred pages and draft a response in the few hours left. AI had produced the submissions. The official who described them was one of 512 civil servants surveyed for a paper published in the *Journal of Law and Society* on 13 November 2026 (Meers, 2026, p. 21).
 
