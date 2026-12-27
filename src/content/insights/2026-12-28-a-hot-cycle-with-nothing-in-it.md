@@ -3,10 +3,9 @@ title: "A Hot Cycle With Nothing In It"
 summary: "Washing firefighters’ cotton undergarments at 40°C cut formaldehyde off-gassing by 91 per cent in a Western Australian study, which also found clean shirts washed after a soiled load came out contaminated. It controlled the garment and the machine; a volunteer washing at home controls neither."
 themes:
   - "Emergency Management & Resilience"
-image: ./130-a-hot-cycle-with-nothing-in-it.jpg
+image: ../../assets/insights/a-hot-cycle-with-nothing-in-it.jpg
 imageCredit: "Photo: NSW Rural Fire Service, via the NSW RFS Flickr archive. Hazard reduction burn at Belrose, February 2011."
-queue: 130
-vault: "130-a-hot-cycle-with-nothing-in-it.md"
+date: 2026-12-28
 ---
 The cheapest control in a new study of firefighter contamination is a wash with no clothes in it.
 
